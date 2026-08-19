@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.cache/
+.npm-cache/
+*.log
+.DS_Store
+.dsh-test/
+.dsh-test*/
